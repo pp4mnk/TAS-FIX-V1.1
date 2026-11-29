@@ -1,4 +1,4 @@
-# TAS-FIX-V1.1
+# TAS-FIX
 
 🇬🇧 English
 
@@ -41,3 +41,19 @@ Copia de seguridad	Incluida
 Restauración al desinstalar	Incluida
 README inglés y español	Incluido
 Créditos by pp4mnk	Incluidos
+
+
+
+version 2
+
+Mejoras de la versión 2.0
+- Corrección del error Capture area outside the screen.
+- Ajuste automático a los límites de pantalla.
+- Corrección del píxel adicional.
+- Rectángulo rojo de cuatro píxeles.
+- Capturas sin congelar la pantalla.
+- Bibliotecas de Slop incluidas.
+- Instalación sin conexión a Internet.
+- Conservación de la configuración actual de TAS.
+- Copia de seguridad automática.
+- README actualizado en español e inglés.
