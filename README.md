@@ -1,4 +1,6 @@
-# TAS-FIX
+# TAS-FIX  ultima version la 2.0
+
+recomendada su descarga... corregidos errores.
 
 🇬🇧 English
 
